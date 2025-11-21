@@ -1,0 +1,5 @@
+{
+  "name": "CryptoViz: Interactive Blockchain Demo",
+  "description": "A highly visual, interactive demonstration of Blockchain technology, Proof-of-Work (PoW), and chain validation. Designed to fulfill OOP requirements with a modern React UI.",
+  "requestFramePermissions": []
+}
